@@ -3,8 +3,6 @@
 
 I have a Bachelor's degree in Cybersecurity. My long-term goal is to become a **Security Engineer or Security Architect**, but for now, I'm looking for a **SOC Analyst** role.
 
-📍 Saarland, Germany
-
 ## 🌱 What I'm doing now
 
 - 📚 Mostly learning languages, especially German and English.
