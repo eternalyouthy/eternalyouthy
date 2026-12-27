@@ -11,7 +11,9 @@ I have a Bachelor's degree in Cybersecurity. My long-term goal is to become a **
 
 - **[SpyCut](https://github.com/eternalyouthy/spy-cut)**: why watch a fake `passwords.txt` when you can watch the real data? If a stealer reads it, the internet gets cut. Works best while nobody knows about it.
 - **[Serum Finder](https://github.com/eternalyouthy/serum-finder)**: drop in a sound and get the closest Serum presets. My first small step into machine learning, a field I like.
-- **[Recognize](https://github.com/eternalyouthy/recognize)**: learn languages by finding connections between words instead of memorizing everything. Try it online: **[just click on me ><](https://etrnly.link/recognize)**
+- **[Recognize](https://github.com/eternalyouthy/recognize)**: learn languages by finding connections between words instead of memorizing everything. 
+
+Try it online: **[just click on me ><](https://etrnly.link/recognize)**
 
 ## 🧠 Background
 
